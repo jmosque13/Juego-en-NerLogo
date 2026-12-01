@@ -77,7 +77,7 @@ Drageria es **muy rápida en la oscuridad** y lenta bajo la luz de las antorchas
 ### Nivel 5: El bosque de Gaioso
 Gaioso se **camufla entre 14 árboles**. Danny debe hacer **clic sobre el árbol sospechoso** (a menos de 5 casillas) para aturdirlo. Si falla, Gaioso se enfurece y se mueve más rápido. El último fragmento está en el centro del bosque.
 
-![Nivel 5](img/nivel5.png)
+![Nivel 5](https://github.com/jmosque13/Juego-en-NerLogo/blob/d8acf193e88109ab9c51a3bae0688eb5fa0cfd50/WhatsApp%20Image%202026-11-28%20at%2010.52.10%20AM%20(4).jpeg)
 
 ---
 
