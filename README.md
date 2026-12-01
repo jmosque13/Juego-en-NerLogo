@@ -72,7 +72,7 @@ Epoch3 **oye todo** mientras haya máquinas encendidas. Danny debe apagar las **
 ### Nivel 4: El castillo de la condesa Drageria
 Drageria es **muy rápida en la oscuridad** y lenta bajo la luz de las antorchas (zonas amarillas). Además, aparece de repente entre la niebla. El fragmento está en la cripta, al norte.
 
-![Nivel 4](img/nivel4.png)
+![Nivel 4](https://github.com/jmosque13/Juego-en-NerLogo/blob/e26fd1a98a2ad8f821a9974859e8778b1f3e8e8d/WhatsApp%20Image%202026-11-28%20at%2010.52.10%20AM%20(3).jpeg)
 
 ### Nivel 5: El bosque de Gaioso
 Gaioso se **camufla entre 14 árboles**. Danny debe hacer **clic sobre el árbol sospechoso** (a menos de 5 casillas) para aturdirlo. Si falla, Gaioso se enfurece y se mueve más rápido. El último fragmento está en el centro del bosque.
