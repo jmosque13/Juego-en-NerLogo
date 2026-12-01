@@ -90,6 +90,6 @@ Gaioso se **camufla entre 14 árboles**. Danny debe hacer **clic sobre el árbol
 | Nombre completo | Código | Correo UTP |
 |---|---|---|
 | _Jose Miguel Mosquera Cordoba_ | 1076323180 | _miguel.mosquera@utp.edu.co_ |
-| _Nombre y apellidos del integrante 2_ | _código_ | _correo@utp.edu.co_ |
+| _Miguel palacio castillo_ | _código_ | _m.palacio4@utp.edu.co_ |
 
 Universidad Tecnológica de Pereira
