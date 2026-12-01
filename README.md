@@ -1,0 +1,91 @@
+# Escondite en la Mansión de Eris
+
+Juego de escondite y persecución en 5 niveles, hecho en **NetLogo 6.4.0**.
+
+Para abrirlo: descarga `juego.nlogo` y ábrelo con [NetLogo 6.4.0](https://ccl.northwestern.edu/netlogo/).
+
+---
+
+## Historia
+
+Danny Desastres es un cazador de monstruos que graba un episodio de su serie en una mansión abandonada. Sin querer despierta a **Eris**, una genia malvada que llevaba siglos atrapada en su lámpara. Divertida y cruel, Eris lo reta a un juego: sobrevivir al escondite de sus monstruos y encontrar los **5 fragmentos de su lámpara**. Si lo atrapan, Danny será su cena.
+
+**El mundo:** la mansión de Eris es un mundo mágico formado por cinco escenarios a los que Danny cae por portales: una tumba en el desierto, una montaña de nieve, una fábrica abandonada, un castillo oscuro y un bosque encantado.
+
+**Los personajes:**
+- **Danny Desastres:** el jugador, un cazador de monstruos.
+- **Eris:** la genia que organiza el juego y observa desde arriba.
+- **Ra-King:** la momia que camina con la cabeza en la mano.
+- **Pieslargos:** el yeti que rastrea huellas.
+- **Epoch3:** el alienígena que escucha las máquinas.
+- **Condesa Drageria:** la vampira, veloz en la oscuridad.
+- **Gaioso:** el espíritu del bosque, camuflado como árbol.
+- **Secuaces:** pequeños ayudantes que patrullan cada nivel.
+
+**El objetivo:** encontrar el fragmento de la lámpara (la estrella amarilla) en cada nivel, sin ser atrapado, hasta reunir los 5 y volver a encerrar a Eris.
+
+---
+
+## Cómo jugar
+
+### Controles y botones
+| Control | Función |
+|---|---|
+| **setup** | Inicia o reinicia el juego |
+| **go** | Pone en marcha el juego (los monstruos se mueven) |
+| **W / A / S / D** | Mover a Danny arriba / izquierda / abajo / derecha |
+| **E** (Esconderse) | Esconderse en una caja o salir de ella |
+| **pausa** (slider) | Controla la velocidad del juego |
+| **Clic del mouse** | Solo en el nivel 5, para señalar a Gaioso |
+
+### Reglas
+- Danny empieza con **3 vidas**.
+- Los monstruos persiguen a Danny cuando lo ven. Si lo tocan, pierde una vida y vuelve a la entrada.
+- Para esconderse, Danny debe estar sobre una **caja (E)**. Escondido, los monstruos no lo ven, pero el aire se agota y debe salir. Si queda sin aliento, tendrá que esperar para volver a esconderse.
+- Cada nivel tiene un desafío distinto (ver la sección de niveles).
+
+### Cómo se gana
+Recogiendo el fragmento (estrella) de los **5 niveles**. Al tomar el quinto, la lámpara se arma y Danny es libre.
+
+### Cómo se pierde
+Cuando Danny se queda sin vidas (**GAME OVER**). Hay que pulsar **setup** para reintentar.
+
+---
+
+## Niveles
+
+### Nivel 1: La tumba de Ra-King (desierto)
+Ra-King persigue a Danny si lo ve él o si lo ve su **cabeza vigía**, que se lanza a otra sala cada cierto tiempo. Hay que esconderse en las cajas y llegar al sarcófago central.
+
+![Nivel 1](img/nivel1.png)
+
+### Nivel 2: La ventisca de Pieslargos (nieve)
+Pieslargos **sigue las huellas** que Danny deja en la nieve. Esconderse borra las huellas cercanas. El fragmento está en el glaciar, en la esquina noreste.
+
+![Nivel 2](img/nivel2.png)
+
+### Nivel 3: La fábrica de Epoch3
+Epoch3 **oye todo** mientras haya máquinas encendidas. Danny debe apagar las **3 máquinas** (cuadros rojos en las esquinas). Solo entonces aparece el fragmento en el núcleo.
+
+![Nivel 3](img/nivel3.png)
+
+### Nivel 4: El castillo de la condesa Drageria
+Drageria es **muy rápida en la oscuridad** y lenta bajo la luz de las antorchas (zonas amarillas). Además, aparece de repente entre la niebla. El fragmento está en la cripta, al norte.
+
+![Nivel 4](img/nivel4.png)
+
+### Nivel 5: El bosque de Gaioso
+Gaioso se **camufla entre 14 árboles**. Danny debe hacer **clic sobre el árbol sospechoso** (a menos de 5 casillas) para aturdirlo. Si falla, Gaioso se enfurece y se mueve más rápido. El último fragmento está en el centro del bosque.
+
+![Nivel 5](img/nivel5.png)
+
+---
+
+## Creadores
+
+| Nombre completo | Código | Correo UTP |
+|---|---|---|
+| _Nombre y apellidos del integrante 1_ | _código_ | _correo@utp.edu.co_ |
+| _Nombre y apellidos del integrante 2_ | _código_ | _correo@utp.edu.co_ |
+
+Universidad Tecnológica de Pereira
