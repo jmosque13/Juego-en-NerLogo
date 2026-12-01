@@ -67,7 +67,7 @@ Pieslargos **sigue las huellas** que Danny deja en la nieve. Esconderse borra la
 ### Nivel 3: La fábrica de Epoch3
 Epoch3 **oye todo** mientras haya máquinas encendidas. Danny debe apagar las **3 máquinas** (cuadros rojos en las esquinas). Solo entonces aparece el fragmento en el núcleo.
 
-![Nivel 3](img/nivel3.png)
+![Nivel 3](https://github.com/jmosque13/Juego-en-NerLogo/blob/64c0053a53a71f8f2d4406e8e19b5368c4e1829e/WhatsApp%20Image%202026-11-28%20at%2010.52.10%20AM%20(2).jpeg)
 
 ### Nivel 4: El castillo de la condesa Drageria
 Drageria es **muy rápida en la oscuridad** y lenta bajo la luz de las antorchas (zonas amarillas). Además, aparece de repente entre la niebla. El fragmento está en la cripta, al norte.
