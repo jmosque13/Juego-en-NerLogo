@@ -50,6 +50,10 @@ Recogiendo el fragmento (estrella) de los **5 niveles**. Al tomar el quinto, la 
 ### Cómo se pierde
 Cuando Danny se queda sin vidas (**GAME OVER**). Hay que pulsar **setup** para reintentar.
 
+
+###informacion a tener en cuenta 
+![info en cuenta]()
+
 ---
 
 ## Niveles
