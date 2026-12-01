@@ -57,7 +57,7 @@ Cuando Danny se queda sin vidas (**GAME OVER**). Hay que pulsar **setup** para r
 ### Nivel 1: La tumba de Ra-King (desierto)
 Ra-King persigue a Danny si lo ve él o si lo ve su **cabeza vigía**, que se lanza a otra sala cada cierto tiempo. Hay que esconderse en las cajas y llegar al sarcófago central.
 
-![Nivel 1](img/nivel1.png)
+![Nivel 1](https://github.com/jmosque13/Juego-en-NerLogo/blob/ae145c50a47f97800c6f92915ad3f4948cae3d46/WhatsApp%20Image%202026-11-28%20at%2010.52.10%20AM.jpeg)
 
 ### Nivel 2: La ventisca de Pieslargos (nieve)
 Pieslargos **sigue las huellas** que Danny deja en la nieve. Esconderse borra las huellas cercanas. El fragmento está en el glaciar, en la esquina noreste.
