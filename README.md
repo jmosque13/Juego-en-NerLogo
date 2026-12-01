@@ -62,7 +62,7 @@ Ra-King persigue a Danny si lo ve él o si lo ve su **cabeza vigía**, que se la
 ### Nivel 2: La ventisca de Pieslargos (nieve)
 Pieslargos **sigue las huellas** que Danny deja en la nieve. Esconderse borra las huellas cercanas. El fragmento está en el glaciar, en la esquina noreste.
 
-![Nivel 2](img/nivel2.png)
+![Nivel 2](https://github.com/jmosque13/Juego-en-NerLogo/blob/9dcca718d67d1b85c4ac91c373917bee75d1008b/WhatsApp%20Image%202026-11-28%20at%2010.52.10%20AM%20(1).jpeg)
 
 ### Nivel 3: La fábrica de Epoch3
 Epoch3 **oye todo** mientras haya máquinas encendidas. Danny debe apagar las **3 máquinas** (cuadros rojos en las esquinas). Solo entonces aparece el fragmento en el núcleo.
