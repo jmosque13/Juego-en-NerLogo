@@ -3,6 +3,7 @@
 Juego de escondite y persecución en 5 niveles, hecho en **NetLogo 6.4.0**.
 
 Para abrirlo: descarga `juego.nlogo` y ábrelo con [NetLogo 6.4.0](https://ccl.northwestern.edu/netlogo/).
+Juego (https://github.com/jmosque13/Juego-en-NerLogo/blob/c71cd7e029f40b6bceceb366ade23dda548e6f5f/juego.nlogo)
 
 ---
 
